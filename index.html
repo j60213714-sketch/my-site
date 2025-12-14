@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Илуткин Дмитрий</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">ДИ<span>.</span></a>
+                
+                <!-- Чекбокс для мобильного меню (без JS) -->
+                <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+                <label for="menu-toggle" class="menu-toggle-label">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#education">Образование</a></li>
+                    <li><a href="#skills">Навыки</a></li>
+                    <li><a href="achievements.html">Достижения</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Илуткин Дмитрий Сергеевич</h1>
+                    <p class="hero-subtitle">Студент 3 курса направления<br>"Информационные системы и технологии"</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Связаться со мной</a>
+                        <a href="achievements.html" class="btn btn-secondary">Мои достижения</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <!-- Аватарная фотография -->
+                        <img src="images/avatar.jpg" alt="Илуткин Дмитрий Сергеевич" width="400" height="500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>Дата рождения:</strong> 6 декабря 2005 года</p>
+                    <p><strong>Образование:</strong> Окончил Пайгусовскую школу с активным участием в олимпиадах и спортивных мероприятиях.</p>
+                    <p><strong>Достижения:</strong> Получил золотой знак отличия ГТО, что свидетельствует о высоком уровне физической подготовки.</p>
+                    <p><strong>Результаты ЕГЭ:</strong> русский язык - 60 баллов, профильная математика - 62 балла, физика - 56 баллов.</p>
+                    <p><strong>Текущее обучение:</strong> Учусь на 3 курсе Поволжского государственного технологического университета в институте механики и машиностроения по направлению "Информационные системы и технологии".</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-text">курс обучения</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">178</div>
+                        <div class="stat-text">баллов ЕГЭ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-text">олимпиад</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number gold">GTO</div>
+                        <div class="stat-text">золотой знак</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Галерея фотографий -->
+            <div class="photo-gallery">
+                <h3>Фотогалерея</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/school.jpg" alt="Пайгусовская школа" width="300" height="200">
+                        <div class="gallery-caption">Пайгусовская школа</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/university.jpg" alt="Поволжский государственный технологический университет" width="300" height="200">
+                        <div class="gallery-caption">Поволжский государственный технологический университет</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/school_study.jpg" alt="Учеба в школе" width="300" height="200">
+                        <div class="gallery-caption">Учеба в школе</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/university_study.jpg" alt="Учеба в университете" width="300" height="200">
+                        <div class="gallery-caption">Учеба в университете</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Образование -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title">Образование</h2>
+            
+            <!-- Таймлайн образования -->
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2020 - 2023</div>
+                    <div class="timeline-content">
+                        <div class="timeline-image">
+                            <img src="images/school.jpg" alt="Пайгусовская школа" width="250" height="150">
+                        </div>
+                        <h3>Пайгусовская школа</h3>
+                        <p>Среднее общее образование</p>
+                        <ul>
+                            <li>Активное участие в олимпиадах по математике, физике, информатике</li>
+                            <li>Золотой знак отличия ГТО</li>
+                            <li>Участие в спортивных соревнованиях</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2023 - настоящее время</div>
+                    <div class="timeline-content">
+                        <div class="timeline-image">
+                            <img src="images/university.jpg" alt="Поволжский государственный технологический университет" width="250" height="150">
+                        </div>
+                        <h3>Поволжский государственный технологический университет</h3>
+                        <p>Направление: "Информационные системы и технологии"</p>
+                        <p>Институт механики и машиностроения</p>
+                        <ul>
+                            <li>3 курс обучения</li>
+                            <li>Средний балл: 4.5</li>
+                            <li>Изучаемые дисциплины: программирование, базы данных, web-технологии</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Навыки и компетенции</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Технические навыки</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Программирование (C++, Python)</span>
+                            <div class="skill-bar">
+                                <div class="skill-level level-75"></div>
+                            </div>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Web-разработка (HTML, CSS)</span>
+                            <div class="skill-bar">
+                                <div class="skill-level level-80"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Базы данных (SQL)</span>
+                            <div class="skill-bar">
+                                <div class="skill-level level-70"></div>
+                            </div>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Личные качества</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Целеустремленность</span>
+                            <div class="skill-bar">
+                                <div class="skill-level level-90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Работа в команде</span>
+                            <div class="skill-bar">
+                                <div class="skill-level level-85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Организационные навыки</span>
+                            <div class="skill-bar">
+                                <div class="skill-level level-80"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>student.ilutkin@pgtu.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h3>Университет</h3>
+                            <p>Поволжский государственный технологический университет</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Местоположение</h3>
+                            <p>г. Йошкар-Ола, Россия</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h3>Направление</h3>
+                            <p>Информационные системы и технологии</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Связаться со мной</h3>
+                    
+                    <form action="#contact" method="GET">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Ваше сообщение" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Илуткин Дмитрий Сергеевич</div>
+                <p>Студент 3 курса направления "Информационные системы и технологии"</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                </div>
+                <div class="footer-nav">
+                    <a href="index.html">Главная</a>
+                    <a href="#about">Обо мне</a>
+                    <a href="achievements.html">Достижения</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="copyright">
+                    &copy; 2025 Илуткин Дмитрий. Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Достижения | Илуткин Дмитрий</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">ДИ<span>.</span></a>
+                
+                
+                <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+                <label for="menu-toggle" class="menu-toggle-label">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="index.html#about">Обо мне</a></li>
+                    <li><a href="index.html#education">Образование</a></li>
+                    <li><a href="index.html#skills">Навыки</a></li>
+                    <li><a href="achievements.html" class="active">Достижения</a></li>
+                    <li><a href="index.html#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция для страницы достижений -->
+    <section class="hero achievements-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Мои достижения</h1>
+                    <p class="hero-subtitle">Олимпиады, спортивные успехи, академические результаты</p>
+                    <div class="hero-btns">
+                        <a href="index.html" class="btn btn-primary">Вернуться на главную</a>
+                        <a href="#ege" class="btn btn-secondary">Результаты ЕГЭ</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="trophy-animation">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Достижения в школе -->
+    <section class="section achievements">
+        <div class="container">
+            <h2 class="section-title">Школьные достижения</h2>
+            
+            <!-- Фото учебы в школе -->
+            <div class="study-photo-section">
+                <div class="study-photo">
+                    <img src="images/school_study.jpg" alt="Учеба в Пайгусовской школе" width="600" height="400">
+                    <div class="photo-caption">Учеба в Пайгусовской школе</div>
+                </div>
+            </div>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal gold"></i>
+                    </div>
+                    <h3>Золотой знак ГТО</h3>
+                    <p>Получен за отличные результаты во всех нормативах ГТО, демонстрирующие высокий уровень физической подготовки.</p>
+                    <div class="achievement-year">2023</div>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Участие в олимпиадах</h3>
+                    <p>Активное участие в школьных и районных олимпиадах по математике, физике, информатике в течение 3 лет.</p>
+                    <div class="achievement-year">2020-2023</div>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Окончание школы</h3>
+                    <p>Успешное окончание Пайгусовской школы с хорошими и отличными оценками по всем предметам.</p>
+                    <div class="achievement-year">2023</div>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Спортивные соревнования</h3>
+                    <p>Участие в школьных и районных спортивных соревнованиях по легкой атлетике, лыжным гонкам.</p>
+                    <div class="achievement-year">2021-2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Результаты ЕГЭ -->
+    <section id="ege" class="section ege-results">
+        <div class="container">
+            <h2 class="section-title">Результаты ЕГЭ</h2>
+            <div class="results-container">
+                <div class="subject-result">
+                    <div class="subject-name">Русский язык</div>
+                    <div class="result-bar">
+                        <div class="result-fill russian">
+                            <span class="result-score">60 баллов</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="subject-result">
+                    <div class="subject-name">Профильная математика</div>
+                    <div class="result-bar">
+                        <div class="result-fill math">
+                            <span class="result-score">62 балла</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="subject-result">
+                    <div class="subject-name">Физика</div>
+                    <div class="result-bar">
+                        <div class="result-fill physics">
+                            <span class="result-score">56 баллов</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ege-summary">
+                <div class="summary-card">
+                    <h3>Суммарный балл</h3>
+                    <div class="total-score">178</div>
+                    <p>баллов по трем предметам</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Средний балл</h3>
+                    <div class="total-score">59.3</div>
+                    <p>балла за один предмет</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Поступление</h3>
+                    <div class="total-score">ПГТУ</div>
+                    <p>Поволжский государственный технологический университет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Университетские достижения -->
+    <section class="section university-achievements">
+        <div class="container">
+            <h2 class="section-title">Университетские достижения</h2>
+            
+            <!-- Фото учебы в университете -->
+            <div class="study-photo-section">
+                <div class="study-photo">
+                    <img src="images/university_study.jpg" alt="Учеба в ПГТУ" width="600" height="400">
+                    <div class="photo-caption">Учеба в Поволжском государственном технологическом университете</div>
+                </div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">1 курс</div>
+                    <div class="timeline-content">
+                        <h3>Адаптация и начало обучения</h3>
+                        <ul>
+                            <li>Успешное прохождение всех дисциплин первого курса</li>
+                            <li>Средний балл: 4.3</li>
+                            <li>Участие в студенческих мероприятиях</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2 курс</div>
+                    <div class="timeline-content">
+                        <h3>Углубление в специальность</h3>
+                        <ul>
+                            <li>Изучение профессиональных дисциплин: программирование, базы данных</li>
+                            <li>Средний балл: 4.5</li>
+                            <li>Работа над первыми проектами по программированию</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">3 курс</div>
+                    <div class="timeline-content">
+                        <h3>Специализация и проекты</h3>
+                        <ul>
+                            <li>Изучение web-технологий и системного анализа</li>
+                            <li>Средний балл: 4.7</li>
+                            <li>Работа над курсовыми проектами</li>
+                            <li>Планирование дипломной работы</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Будущие цели -->
+    <section class="section future-goals">
+        <div class="container">
+            <h2 class="section-title">Будущие цели</h2>
+            <div class="goals-container">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Завершение обучения</h3>
+                    <p>Успешно закончить обучение в ПГТУ с высоким средним баллом.</p>
+                    <div class="goal-timeline">2027 год</div>
+                </div>
+                
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Разработка дипломного проекта</h3>
+                    <p>Создание полноценного IT-проекта в качестве дипломной работы.</p>
+                    <div class="goal-timeline">2026-2027 год</div>
+                </div>
+                
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Трудоустройство</h3>
+                    <p>Найти работу по специальности "Информационные системы и технологии".</p>
+                    <div class="goal-timeline">После 2027 года</div>
+                </div>
+                
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Профессиональный рост</h3>
+                    <p>Развиваться как специалист в области IT, изучать новые технологии.</p>
+                    <div class="goal-timeline">Постоянно</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Илуткин Дмитрий Сергеевич</div>
+                <p>Студент 3 курса направления "Информационные системы и технологии"</p>
+                <div class="social-links">
+                    <a href="https://vk.com/ilutkin5" class="social-link"><i class="fab fa-vk"></i></a>
+                    <a href="https://t.me/ilutkad" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                </div>
+                <div class="footer-nav">
+                    <a href="index.html">Главная</a>
+                    <a href="index.html#about">Обо мне</a>
+                    <a href="achievements.html">Достижения</a>
+                    <a href="index.html#contact">Контакты</a>
+                </div>
+                <div class="copyright">
+                    &copy; 2025 Илуткин Дмитрий. Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
